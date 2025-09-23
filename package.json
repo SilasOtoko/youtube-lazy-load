@@ -1,6 +1,6 @@
 {
   "name": "youtube-lazy-hatch",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A tool for lazy-loading YouTube API scripts until triggered.",
   "git-repository": "https://github.com/rare-bird-inc/youtube-lazy-hatch",
   "author": "Josiah Schaefer",
