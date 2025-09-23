@@ -33,7 +33,6 @@ function setPlaceholder(item) {
     const img = document.createElement('img');
 
     img.src = imageSrc;
-    img.setAttribute('loading', 'lazy');
     img.addEventListener('load', function() {
         item.appendChild(img);
     });
