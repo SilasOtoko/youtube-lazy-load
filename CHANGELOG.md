@@ -1,1 +1,2 @@
+- adjusting to work with minimal setup and including styles
 - initial commit
