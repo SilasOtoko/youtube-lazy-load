@@ -1,0 +1,71 @@
+.ylh-youtube-embed-wrapper {
+    aspect-ratio: 16 / 9;
+}
+
+.ylh-youtube-embed {
+    height: 100%;
+    width: 100%;
+    position: relative;
+    background: transparent;
+    border: 0;
+    padding: 0;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+
+    img, iframe {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        margin: 0;
+        border: 0;
+    }
+
+    &::after {
+        content: '';
+        height: 1px;
+        width: 100%;
+        position: absolute;
+        mix-blend-mode: multiply;
+    }
+}
+
+.ylh-facade {
+    height: calc(100% - 2px); /* offset annoying single pixel black line */
+
+    &::before {
+        content: '';
+        position: absolute;
+        height: 100%;
+        width: 100%;
+        top: 0;
+        left: 0;
+        background: #232323;
+        opacity: 0;
+        transition: opacity 250ms;
+    }
+
+    &:hover {
+        cursor: pointer;
+
+        &::before {
+            opacity: 0.5;
+        }
+
+        .ylh-play-button{
+            color: #FF0000;
+        }
+    }
+}
+
+.ylh-play-button {
+    width: 70px;
+    height: 50px;
+    z-index: 1;
+    color: #212121;
+    opacity: 0.8;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate3d(-50%, -50%, 0);
+    transition: color 250ms;
+}

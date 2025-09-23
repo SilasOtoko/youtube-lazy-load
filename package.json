@@ -2,14 +2,18 @@
   "name": "youtube-lazy-hatch",
   "version": "1.0.0",
   "description": "A tool for lazy-loading YouTube API scripts until triggered.",
+  "git-repository": "https://github.com/rare-bird-inc/youtube-lazy-hatch",
+  "author": "Josiah Schaefer",
   "license": "ISC",
-  "author": "",
   "type": "commonjs",
-  "main": "index.js",
+  "main": "dist/index.js",
   "directories": {
     "test": "test"
   },
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
-  }
+  },
+  "files": [
+    "dist"
+  ]
 }
