@@ -39,9 +39,8 @@ function setPlaceholder(item) {
 }
 
 function setPlayerClickListener(item) {
-    const videoTrigger = item.querySelector('.ylh-play-button');
 
-    videoTrigger.addEventListener('click', function() {
+    item.addEventListener('click', function() {
 
         initializeVideo(item);
     });
