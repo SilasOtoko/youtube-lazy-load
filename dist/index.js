@@ -39,14 +39,14 @@ function setPlaceholder(item) {
 }
 
 function setPlayerClickListener(item) {
+    const controller = new AbortController();
+    item._clickController = controller;
 
-    item.addEventListener('click', function() {
-
-        initializeVideo(item);
-    });
+    item.addEventListener('click', initializeVideo, { signal: controller.signal });
 }
 
-function initializeVideo(item) {
+function initializeVideo(e) {
+    const item = e.target;
 
     let src = item.dataset.src;
     let title = item.dataset.title;
