@@ -46,7 +46,7 @@ function setPlayerClickListener(item) {
 }
 
 function initializeVideo(e) {
-    const item = e.target;
+    const item = e.currentTarget;
 
     let src = item.dataset.src;
     let title = item.dataset.title;
